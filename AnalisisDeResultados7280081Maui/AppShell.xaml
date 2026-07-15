@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="AnalisisDeResultados7280081Maui.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:AnalisisDeResultados7280081Maui"
+    Title="AnalisisDeResultados7280081Maui">
+
+
+    <Shell.FlyoutHeader>
+
+        <VerticalStackLayout
+            Padding="20">
+
+            <Label
+                Text="📖 Poema"
+                FontSize="30"
+                FontAttributes="Bold"/>
+
+        </VerticalStackLayout>
+
+    </Shell.FlyoutHeader>
+
+
+    <FlyoutItem
+        Title="No te rindas">
+
+
+        <ShellContent
+            ContentTemplate="{DataTemplate local:MainPage}"
+            Route="MainPage"/>
+
+
+    </FlyoutItem>
+
+
+    <Shell.FlyoutFooter>
+
+        <VerticalStackLayout
+            Padding="20">
+
+            <Label
+                Text="Mario Benedetti"
+                FontSize="18"/>
+
+        </VerticalStackLayout>
+
+
+    </Shell.FlyoutFooter>
+
+</Shell>
